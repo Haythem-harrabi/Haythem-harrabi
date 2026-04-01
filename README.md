@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Haythem Harrabi !</h1>
-<h3 align="center">A software engineering student currently completing my engineering degree at IMT Mines Albi university.</h3>
+<h3 align="center">A Data engineering student currently completing my degree at IMT Mines Albi university.</h3>
 
 * ➡️​ I'm into software development, cloud computing, devops and machine learning.
 * 🌍 I'm from Tunisia but currently based in France
