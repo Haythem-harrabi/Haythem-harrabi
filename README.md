@@ -18,8 +18,12 @@
 * 🧠 Languages I prefer the most: Python, TypeScript, Java
 * 🤔 My other software related interests: 🤖 AI & LLMs, CI/CD, software architecture, Data engineering.
   
+
 <p align="center">
-  <img src="assets/github_stats.svg" alt="Terminal Stats Card" />
+  <a href="https://github.com/Haythem-Harrabi">
+    <img src="https://github-stats-terminal-style-five.vercel.app/api/stats?username=Haythem-Harrabi&theme=tokyonight"
+         alt="GitHub terminal stats" width="800">
+  </a>
 </p>
 
 ### ✨ About me
