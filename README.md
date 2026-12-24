@@ -1,10 +1,15 @@
-<h1 align="center">Hi 👋, I'm Haythem Harrabi !</h1>
-<h3 align="center">A Data engineering student currently completing my degree at IMT Mines Albi university.</h3>
+<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=Haythem-harrabi.Haythem-harrabi" />
+
+<h1 align="center">
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1000&color=F7F7F7&background=000000&center=true&vCenter=true&width=435&lines=Hi+%F0%9F%91%8B%2C+I'm+Haythem+Harrabi+!;Welcome+to+my+github+profile+!" alt="Typing SVG" /></a>
+</h1>
+
+<h3 align="center">A Data / AI engineering student currently completing my degree at IMT Mines Albi university.</h3>
 
 * ➡️​ I'm into software development, cloud computing, devops and machine learning.
-* 🌍 I'm from Tunisia but currently based in France
+* 🌍 I'm currently based in France
 * ✉️ You can contact me at [harrabihaithem21@gmail.com](mailto:harrabihaithem21@gmail.com)
-* 🧠 Languages I prefer the most: JavaScript, TypeScript, Java
+* 🧠 Languages I prefer the most: Python, TypeScript, Java
 * 🤔 My other software related interests: 🤖 AI & LLMs, CI/CD, software architecture, Data engineering.
   
 ### 🔗 Connect With Me
@@ -15,7 +20,7 @@
 
 ### ✨ About me
 
-Software engineering student completing an engineering degree at IMT Mines Albi (Data Engineering). Background in Cloud Computing (ESPRIT) and a Bachelor’s in Computer Science from the Higher Institute of Computer Science of Ariana. Hands-on experience in web development, DevOps, and cloud architecture through academic projects and internships.
+Software engineering student completing an engineering degree at IMT Mines Albi (Data / AI Engineering). Background in Cloud Computing (ESPRIT) and a Bachelor’s in Computer Science from the Higher Institute of Computer Science of Ariana. Hands-on experience in web development, DevOps, and cloud architecture through academic projects and internships.
 <br />
 Always open to collaborating on impactful projects.
 
